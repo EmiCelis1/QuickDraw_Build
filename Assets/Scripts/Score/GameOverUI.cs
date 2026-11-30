@@ -132,13 +132,13 @@ public class GameOverUI : MonoBehaviour
     {
         // Importante restablecer el tiempo a 1 antes de recargar la escena
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("Mapa");
     }
 
     public void BotonSalirOMenu(string nombreEscenaMenu)
     {
         // Restablecer el tiempo a 1 antes de cambiar de escena
         Time.timeScale = 1f;
-        SceneManager.LoadScene(nombreEscenaMenu);
+        SceneManager.LoadScene("Menu");
     }
 }
